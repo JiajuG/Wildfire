@@ -2,6 +2,7 @@
 # Empirical Analysis of Forestry Fire Prevention Statistics
 
 This repository provides the Stata implementation for the empirical analysis of forestry fire prevention statistics.
+The analysis data (in Excel format) can be obtained from Appendix 2 of the supplementary materials of the paper.
 
 ### Key Features and Analytical Workflow:
 * **Data Pre-processing**: Includes variable construction, log-transformation, and the generation of lagged terms to address potential endogeneity.
